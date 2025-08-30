@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="estilos.css">
+</head>
+<body>
+    <header>
+        <nav>
+            <a href="/producto">usuario</a>
+        </nav>
+    </header>
+    <!-- <table>
+        <thead>
+            <tr>
+                <th>Titulo</th>
+                <th>Descripcion</th>
+            </tr>
+        </thead>
+        <tbody>
+            <%productos.forEach(producto=>{%>
+                <tr>
+                    <td><%=producto.title%></td>
+                    <td><%=producto.description%></td>
+                </tr>
+            
+                    <%})%>   
+        </tbody>
+    </table> -->
+    <h1>Productos</h1>
+    <main>
+  <section class="products">
+    <%productos.forEach(producto =>{%>
+      <div>
+        <article>
+            <h2><%= producto.title %></h2>
+            <p><%= producto.description %></p>
+            </article>
+        </div>
+        <%})%>
+  </section>
+</main>
+
+</body>
+</html>

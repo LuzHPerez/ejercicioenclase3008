@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Usuarios</title>
+</head>
+<body>
+    <header>
+        <nav>
+            <a href="/usuarios">usuario</a>
+        </nav>
+    </header>
+    <h1>Usuarios</h1>
+    <main>
+  <section class="products">
+    <%usuarios.forEach(usuarios =>{%>
+      <div>
+        <article>
+            <h2><%= usuarios.email %></h2>
+            <p><%= usuarios.username %></p>
+            <p><%= usuarios.name.fistname %></p>
+            <p><%= usuarios.name.lastname %></p>
+            <p><%= usuarios.address.city %></p>
+            <p><%= usuarios.address.street %></p>
+            </article>
+        </div>
+        <%})%>
+  </section>
+</main>
+</body>
+</html>
